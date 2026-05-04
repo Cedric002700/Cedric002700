@@ -1,16 +1,26 @@
-## Hi there 👋
+  # Cédric Bard — Développeur web PHP / JavaScript
 
-<!--
-**Cedric002700/Cedric002700** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  📍 Près de Rennes (35) · 3 ans d'expérience sur un projet SaaS en production
+  dans le secteur du transport.
 
-Here are some ideas to get you started:
+  ## 🛠  Stack technique
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  **Back-end** — PHP · SQL / MySQL (requêtes complexes, modélisation)
+  **Front-end** — JavaScript · HTML · CSS
+  **Outils** — Git / GitHub · Visual Studio Code · PHPMyAdmin · FileZilla
+
+  ## 🚚 Projet principal : eSY-Center
+
+  Espace client web utilisé par une trentaine d'entreprises de transport.
+  Développé en équipe sur 3 ans.
+
+  Modules dont j'avais la charge :
+  - 📅 Prévisionnel de temps de service
+  - 💰 Calcul de paie et de primes
+  - 🗓  Calendrier des absences
+  - 🗺  Map : suivi GPS temps réel des véhicules sur carte interactive
+  - 🔗 Intégrations API (services tiers, envoi SMS)
+
+  ## 📬 Contact
+
+  bard.cedric27@gmail.com
