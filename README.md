@@ -23,4 +23,4 @@
 
   ## 📬 Contact
 
-  bard.cedric27@gmail.com
+  cedricbard27@gmail.com
